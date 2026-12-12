@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include<stdlib.h>
 
-int Maximum(
+int Minimum(
                 int iNo1,
                 int iNo2, 
                 int iNo3
@@ -34,7 +34,7 @@ int main()
     printf("enter third number : \n");
     scanf("%d",&iValue3);
 
-    iResult = Maximum(iValue1,iValue2,iValue3);
+    iResult = Minimum(iValue1,iValue2,iValue3);
 
     printf("Maximum is : %d\n",iResult);
 

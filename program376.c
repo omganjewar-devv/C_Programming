@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <stdbool.h>
 
-int Maximum(int Arr[] , int iLenght)
+int Minimum(int Arr[] , int iLenght)
 {
     int iCnt = 0 , iMax = 0;
 
@@ -38,7 +38,7 @@ int main()
         scanf("%d",&ptr[iCnt]);
     }
 
-    iRet = Maximum(ptr,iSize);
+    iRet = Minimum(ptr,iSize);
 
     printf("Maximum element is : %d\n",iRet);
     

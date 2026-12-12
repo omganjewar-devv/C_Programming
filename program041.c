@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include<stdlib.h>
 
-void Maximum(int iNo1 , int iNo2)
+void Minimum(int iNo1 , int iNo2)
 {
     if(iNo1>iNo2)
     {
@@ -23,7 +23,7 @@ int main()
     printf("enter second number : \n");
     scanf("%d",&iValue2);
 
-    Maximum(iValue1,iValue2);
+    Minimum(iValue1,iValue2);
 
     return EXIT_SUCCESS;
 }
