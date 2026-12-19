@@ -198,18 +198,6 @@ int main()
     iRet = Count(head);
     printf("Number of nodes are : %d\n",iRet);
 
-    // DeleteFirst(&head);
-
-    // Display(head);
-    // iRet = Count(head);
-    // printf("Number of nodes are : %d\n",iRet);
-
-    // DeleteLast(&head);
-
-    // Display(head);
-    // iRet = Count(head);
-    // printf("Number of nodes are : %d\n",iRet);
-
     InsertAtPos(&head , 105 , 5);
 
     Display(head);
